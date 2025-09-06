@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# Production
+dist
+
+# Misc
+.DS_Store
+*.local
+
+# Logs
+*.log
+
+# Editor
+.vscode
+.idea
+
+# Environment
+.env
+.env.local
+.env.production
